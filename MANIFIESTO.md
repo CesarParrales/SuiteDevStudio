@@ -74,6 +74,8 @@ Total: 39 skills (34 de dominio + 4 meta/proceso + 1 integración opt-in)
   skill-evolution Modo 7        → Cierre trimestral (quarterly-harness.md)
   docs/harness-quarterly-2026-06.md → Informe Modo 7 trimestral
   docs/evaluation-ponytail.md → Escalera código mínimo (ideas adaptadas, opt-in)
+  docs/evaluation-unslop.md → Señales anti-slop + polish-passes (CC BY; no plugin)
+  docs/evaluation-egm.md → Goldfish (ojos frescos) + drift doc↔código; no plugin EGM
   docs/evaluation-kiro.md → Spec feature grande / bug crítico (work-spec.md); flujo corto intacto
   docs/evaluation-vibe-2026.md → Spec vivo, explorar y fijar, verificador que no edita
   docs/evaluation-cloudflare-security-audit.md → Veredictos de auditoría en security-checklist; skill Cloudflare no instalado

@@ -8,6 +8,7 @@ description: >
   bundle analysis, tree shaking, minificación, compresión, optimización de
   imágenes, o cuando diga "mi sitio está lento", "cómo mejoro el score de
   Lighthouse", "cómo reduzco el bundle", "cómo optimizo el tiempo de carga",
+  "test de carga", "cuántos usuarios aguanta", k6, load/stress/spike test,
   o cualquier variante relacionada con performance frontend y web.
 ---
 
@@ -20,6 +21,7 @@ Optimización de performance para aplicaciones web modernas.
 **Caché, CDN y red → `references/cache-network.md`**
 **Imágenes y assets → `references/assets.md`**
 **Backend performance → `references/backend-perf.md`**
+**Testing de carga con k6 (SLO como gate) → `references/load-k6.md`**
 
 ---
 

@@ -1,0 +1,1133 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Suite Dev Studio - Premium Landing Skills</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0e1117;
+      --bg-soft: #161b24;
+      --surface: rgba(255, 255, 255, 0.06);
+      --surface-2: rgba(255, 255, 255, 0.03);
+      --line: rgba(255, 255, 255, 0.12);
+      --text: #f2f3f7;
+      --muted: #a6afc3;
+      --primary: #d8b36a;
+      --primary-soft: rgba(216, 179, 106, 0.14);
+      --accent: #7dd3c4;
+      --success: #78d1a6;
+      --danger: #f0a7a0;
+      --space-1: 4px;
+      --space-2: 8px;
+      --space-3: 12px;
+      --space-4: 16px;
+      --space-5: 24px;
+      --space-6: 32px;
+      --space-7: 48px;
+      --space-8: 64px;
+      --space-9: 96px;
+      --radius-sm: 12px;
+      --radius-md: 20px;
+      --radius-lg: 28px;
+      --shadow: 0 24px 80px rgba(0, 0, 0, 0.28);
+      --max: 1180px;
+      --header-height: 88px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: "Manrope", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top left, rgba(216,179,106,0.12), transparent 28%),
+        radial-gradient(circle at 80% 15%, rgba(125,211,196,0.08), transparent 20%),
+        linear-gradient(180deg, #0c0f14 0%, #10131a 30%, #0e1117 100%);
+      line-height: 1.58;
+    }
+
+    img { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    .container { width: min(var(--max), calc(100vw - 32px)); margin: 0 auto; }
+    .section { padding: var(--space-8) 0; }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .eyebrow::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: var(--primary);
+      box-shadow: 0 0 0 6px rgba(216,179,106,0.12);
+    }
+
+    h1, h2, h3, h4 {
+      font-family: "Sora", sans-serif;
+      line-height: 1.04;
+      letter-spacing: -0.04em;
+      margin: 0;
+    }
+
+    h1 {
+      font-size: clamp(44px, 7vw, 88px);
+      max-width: 10ch;
+      margin-top: var(--space-5);
+    }
+    h2 {
+      font-size: clamp(32px, 4vw, 56px);
+      max-width: 11ch;
+    }
+    h3 { font-size: clamp(20px, 2vw, 30px); }
+    p {
+      margin: 0;
+      color: var(--muted);
+      max-width: 70ch;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      backdrop-filter: blur(14px);
+      background: rgba(10, 13, 18, 0.72);
+      border-bottom: 1px solid rgba(255,255,255,0.05);
+    }
+    .nav {
+      min-height: var(--header-height);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-5);
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      font-family: "Sora", sans-serif;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+    }
+    .brand-mark {
+      width: 44px;
+      height: 44px;
+      border-radius: 14px;
+      display: grid;
+      place-items: center;
+      background:
+        linear-gradient(145deg, rgba(216,179,106,0.9), rgba(125,211,196,0.58));
+      color: #111;
+      font-size: 14px;
+      font-weight: 800;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+      color: var(--muted);
+      font-size: 15px;
+    }
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 48px;
+      padding: 0 18px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      font-weight: 700;
+      transition: transform .22s ease, background .22s ease, border-color .22s ease;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary {
+      background: var(--primary);
+      color: #17130d;
+      box-shadow: 0 10px 30px rgba(216,179,106,0.2);
+    }
+    .btn-secondary {
+      background: transparent;
+      color: var(--text);
+      border-color: rgba(255,255,255,0.12);
+    }
+
+    #nav-toggle,
+    #slide-1,
+    #slide-2,
+    #slide-3 { display: none; }
+
+    .hamburger {
+      display: none;
+      width: 48px;
+      height: 48px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,0.12);
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+    .hamburger span,
+    .hamburger span::before,
+    .hamburger span::after {
+      content: "";
+      display: block;
+      width: 18px;
+      height: 2px;
+      border-radius: 2px;
+      background: var(--text);
+      position: relative;
+      transition: transform .2s ease, opacity .2s ease;
+    }
+    .hamburger span::before { position: absolute; top: -6px; }
+    .hamburger span::after { position: absolute; top: 6px; }
+
+    .hero {
+      padding: 42px 0 34px;
+    }
+    .hero-layout {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: var(--space-6);
+      align-items: end;
+    }
+    .hero-copy p {
+      margin-top: var(--space-5);
+      font-size: 18px;
+      max-width: 58ch;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: var(--space-6);
+    }
+
+    .trust-row {
+      margin-top: var(--space-7);
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: var(--space-4);
+    }
+    .trust-item {
+      padding: 20px;
+      border-radius: var(--radius-md);
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.1);
+    }
+    .trust-item strong {
+      display: block;
+      color: var(--text);
+      font-size: 15px;
+      margin-bottom: 6px;
+    }
+    .trust-item span {
+      display: block;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .carousel-shell {
+      position: relative;
+      padding: 22px;
+      border-radius: 32px;
+      background:
+        linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02));
+      border: 1px solid rgba(255,255,255,0.1);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+    .carousel-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-5);
+      margin-bottom: var(--space-4);
+    }
+    .carousel-top strong {
+      font-family: "Sora", sans-serif;
+      font-size: 16px;
+      letter-spacing: -0.02em;
+    }
+    .carousel-top span {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .slides {
+      position: relative;
+      min-height: 620px;
+    }
+    .slide {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity .35s ease;
+      display: grid;
+      grid-template-rows: 430px auto;
+      gap: 16px;
+    }
+    .slide-media {
+      position: relative;
+      overflow: hidden;
+      border-radius: 24px;
+      border: 1px solid rgba(255,255,255,0.08);
+      background-color: #111;
+      background-size: cover;
+      background-position: center;
+    }
+    .slide-media::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, transparent 42%, rgba(7,9,14,0.85) 100%);
+    }
+    .slide-media-content {
+      position: absolute;
+      left: 24px;
+      right: 24px;
+      bottom: 24px;
+      z-index: 2;
+      display: grid;
+      gap: 8px;
+    }
+    .slide-media-content small {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: rgba(255,255,255,0.72);
+    }
+    .slide-media-content strong {
+      font-family: "Sora", sans-serif;
+      font-size: 28px;
+      max-width: 12ch;
+    }
+    .slide-notes {
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: 14px;
+    }
+    .note-card {
+      border-radius: 18px;
+      padding: 18px;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+    .note-card strong {
+      display: block;
+      margin-bottom: 6px;
+      font-size: 14px;
+      color: var(--text);
+    }
+    .note-card p { font-size: 14px; }
+
+    #slide-1:checked ~ .hero-layout .slide-1,
+    #slide-2:checked ~ .hero-layout .slide-2,
+    #slide-3:checked ~ .hero-layout .slide-3 {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .carousel-dots {
+      display: flex;
+      gap: 10px;
+      margin-top: 18px;
+    }
+    .carousel-dots label {
+      width: 44px;
+      height: 10px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.15);
+      cursor: pointer;
+      transition: background .2s ease, transform .2s ease;
+    }
+    #slide-1:checked ~ .hero-layout .carousel-dots label[for="slide-1"],
+    #slide-2:checked ~ .hero-layout .carousel-dots label[for="slide-2"],
+    #slide-3:checked ~ .hero-layout .carousel-dots label[for="slide-3"] {
+      background: var(--primary);
+      transform: scaleX(1.05);
+    }
+
+    .section-head {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      align-items: end;
+      gap: var(--space-5);
+      margin-bottom: var(--space-6);
+    }
+    .section-head p { max-width: 56ch; }
+
+    .curated-grid {
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: var(--space-5);
+    }
+    .large-panel,
+    .stack-panel,
+    .post-card,
+    .testimonial,
+    .recommendation-card,
+    .newsletter,
+    .footer-grid,
+    .map-card {
+      border-radius: 28px;
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.09);
+      box-shadow: var(--shadow);
+    }
+    .large-panel {
+      padding: 28px;
+      min-height: 420px;
+      display: grid;
+      align-content: end;
+      gap: 16px;
+      background:
+        linear-gradient(180deg, rgba(7,9,14,0.15), rgba(7,9,14,0.86)),
+        url("https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=1200&q=80") center/cover;
+    }
+    .large-panel p,
+    .large-panel li { color: rgba(255,255,255,0.8); }
+    .panel-list {
+      padding-left: 18px;
+      margin: 0;
+      display: grid;
+      gap: 8px;
+      max-width: 54ch;
+    }
+
+    .stack-panel {
+      padding: 20px;
+      display: grid;
+      gap: 14px;
+    }
+    .mini-stat {
+      padding: 18px;
+      border-radius: 18px;
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(255,255,255,0.07);
+    }
+    .mini-stat strong {
+      display: block;
+      font-size: 28px;
+      font-family: "Sora", sans-serif;
+      margin-bottom: 5px;
+    }
+    .mini-stat span { font-size: 14px; color: var(--muted); }
+
+    .content-grid,
+    .testimonial-grid,
+    .recommendation-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: var(--space-5);
+    }
+    .post-card,
+    .testimonial,
+    .recommendation-card {
+      overflow: hidden;
+    }
+    .post-image {
+      height: 240px;
+      background-size: cover;
+      background-position: center;
+    }
+    .post-content,
+    .testimonial-content,
+    .recommendation-content {
+      padding: 20px;
+      display: grid;
+      gap: 10px;
+    }
+    .post-meta,
+    .testimonial-role,
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 12px;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+    .pill {
+      padding: 7px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,0.1);
+      background: rgba(255,255,255,0.04);
+      text-transform: none;
+      letter-spacing: 0;
+      font-size: 13px;
+    }
+
+    .testimonial {
+      position: relative;
+      min-height: 320px;
+    }
+    .quote-mark {
+      font-family: "Sora", sans-serif;
+      font-size: 72px;
+      line-height: .8;
+      color: var(--primary-soft);
+    }
+    .person {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-top: 8px;
+    }
+    .avatar {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    .recommendation-card {
+      padding: 24px;
+      display: grid;
+      gap: 16px;
+      min-height: 260px;
+    }
+    .recommendation-card ul {
+      padding-left: 18px;
+      margin: 0;
+      display: grid;
+      gap: 10px;
+      color: var(--muted);
+    }
+
+    .map-wrap {
+      display: grid;
+      grid-template-columns: .9fr 1.1fr;
+      gap: var(--space-5);
+      align-items: stretch;
+    }
+    .map-copy {
+      display: grid;
+      gap: 18px;
+      align-content: center;
+    }
+    .map-card {
+      min-height: 460px;
+      overflow: hidden;
+      position: relative;
+      background:
+        linear-gradient(180deg, rgba(10,13,18,0.12), rgba(10,13,18,0.5)),
+        url("https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&w=1400&q=80") center/cover;
+    }
+    .map-overlay {
+      position: absolute;
+      inset: auto 22px 22px 22px;
+      border-radius: 20px;
+      padding: 18px;
+      background: rgba(12, 15, 20, 0.7);
+      border: 1px solid rgba(255,255,255,0.08);
+      backdrop-filter: blur(10px);
+      display: grid;
+      gap: 10px;
+    }
+
+    .newsletter {
+      padding: 34px;
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: var(--space-5);
+      align-items: center;
+      background:
+        radial-gradient(circle at top right, rgba(216,179,106,0.16), transparent 26%),
+        rgba(255,255,255,0.04);
+    }
+    .newsletter-form {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 12px;
+    }
+    .newsletter input {
+      min-height: 52px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,0.1);
+      padding: 0 18px;
+      background: rgba(255,255,255,0.05);
+      color: var(--text);
+      font: inherit;
+      outline: none;
+    }
+
+    footer { padding: 0 0 34px; }
+    .footer-grid {
+      padding: 28px;
+      display: grid;
+      grid-template-columns: 1.2fr .8fr .8fr .8fr;
+      gap: 22px;
+    }
+    .footer-grid h4 {
+      font-size: 14px;
+      letter-spacing: 0;
+      margin-bottom: 12px;
+    }
+    .footer-grid ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      gap: 10px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .socials {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 16px;
+    }
+    .socials a {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      border: 1px solid rgba(255,255,255,0.1);
+      background: rgba(255,255,255,0.04);
+      color: var(--text);
+      font-weight: 700;
+    }
+    .footer-note {
+      margin-top: 16px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    @media (max-width: 1080px) {
+      .hero-layout,
+      .curated-grid,
+      .map-wrap,
+      .newsletter,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+      .content-grid,
+      .testimonial-grid,
+      .recommendation-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 840px) {
+      .nav-links,
+      .nav-actions .btn-secondary {
+        display: none;
+      }
+      .hamburger { display: inline-flex; }
+      .nav-actions { margin-left: auto; }
+      .mobile-menu {
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height .25s ease;
+      }
+      #nav-toggle:checked ~ .topbar .mobile-menu {
+        max-height: 360px;
+        padding-bottom: 16px;
+      }
+      #nav-toggle:checked ~ .topbar .hamburger span {
+        background: transparent;
+      }
+      #nav-toggle:checked ~ .topbar .hamburger span::before {
+        transform: translateY(6px) rotate(45deg);
+      }
+      #nav-toggle:checked ~ .topbar .hamburger span::after {
+        transform: translateY(-6px) rotate(-45deg);
+      }
+      .mobile-menu nav {
+        display: grid;
+        gap: 12px;
+        padding-top: 8px;
+      }
+      .mobile-menu a {
+        padding: 14px 0;
+        border-top: 1px solid rgba(255,255,255,0.08);
+        color: var(--muted);
+      }
+      .trust-row,
+      .slide-notes,
+      .content-grid,
+      .testimonial-grid,
+      .recommendation-grid,
+      .newsletter-form {
+        grid-template-columns: 1fr;
+      }
+      .slides { min-height: 680px; }
+    }
+
+    @media (max-width: 620px) {
+      .section { padding: var(--space-7) 0; }
+      h1 { font-size: clamp(38px, 14vw, 56px); }
+      h2 { max-width: none; }
+      .slides { min-height: 720px; }
+      .slide { grid-template-rows: 320px auto; }
+      .slide-notes { gap: 10px; }
+      .newsletter,
+      .footer-grid,
+      .carousel-shell,
+      .large-panel,
+      .map-overlay {
+        padding-left: 18px;
+        padding-right: 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <input type="checkbox" id="nav-toggle">
+  <div class="topbar">
+    <div class="container nav">
+      <a class="brand" href="#top">
+        <span class="brand-mark">SD</span>
+        <span>Suite Dev Studio</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Principal">
+        <a href="#skills">Skills</a>
+        <a href="#contenido">Contenido</a>
+        <a href="#testimonios">Testimonios</a>
+        <a href="#recomendaciones">Recomendaciones</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn btn-secondary" href="#mapa">Ver estudio</a>
+        <a class="btn btn-primary" href="#suscripcion">Instalar suite</a>
+        <label class="hamburger" for="nav-toggle" aria-label="Abrir menu">
+          <span></span>
+        </label>
+      </div>
+    </div>
+
+    <div class="container mobile-menu">
+      <nav aria-label="Menu movil">
+        <a href="#skills">Skills</a>
+        <a href="#contenido">Contenido</a>
+        <a href="#testimonios">Testimonios</a>
+        <a href="#recomendaciones">Recomendaciones</a>
+        <a href="#mapa">Mapa</a>
+        <a href="#suscripcion">Suscripcion</a>
+      </nav>
+    </div>
+  </div>
+
+  <main id="top">
+    <section class="hero container">
+      <input type="radio" id="slide-1" name="hero-slides" checked>
+      <input type="radio" id="slide-2" name="hero-slides">
+      <input type="radio" id="slide-3" name="hero-slides">
+
+      <div class="hero-layout">
+        <div class="hero-copy">
+          <span class="eyebrow">Premium workflow para equipos de software</span>
+          <h1>La suite que instala criterio, no solo prompts.</h1>
+          <p>
+            Skills listas para ejecución, gates de calidad, decisiones trazables y una
+            experiencia pensada para estudios que venden confianza, velocidad y entregables
+            con oficio. [HIPOTESIS] Enfocado a equipos B2B que quieren una presencia premium.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#suscripcion">Empezar instalación</a>
+            <a class="btn btn-secondary" href="#contenido">Explorar el sistema</a>
+          </div>
+
+          <div class="trust-row">
+            <div class="trust-item">
+              <strong>Instalación accionable</strong>
+              <span>Bootstrap, reglas, project-memory y harness listos desde el primer día.</span>
+            </div>
+            <div class="trust-item">
+              <strong>Calidad repetible</strong>
+              <span>Testing, seguridad, UX y feedback estructurado en un solo lenguaje operativo.</span>
+            </div>
+            <div class="trust-item">
+              <strong>Presentación premium</strong>
+              <span>La narrativa visual acompaña el nivel de rigor técnico del estudio.</span>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="carousel-shell">
+            <div class="carousel-top">
+              <div>
+                <strong>Hero showcase</strong>
+                <span>Carrusel editorial para mostrar el valor del sistema</span>
+              </div>
+              <span>01 / 03</span>
+            </div>
+
+            <div class="slides">
+              <article class="slide slide-1">
+                <div class="slide-media" style="background-image:url('https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1200&q=80');">
+                  <div class="slide-media-content">
+                    <small>Installed skills experience</small>
+                    <strong>Un onboarding que ya se siente como producto.</strong>
+                  </div>
+                </div>
+                <div class="slide-notes">
+                  <div class="note-card">
+                    <strong>Dirección</strong>
+                    <p>Hero oscuro, sobrio y con imágenes de equipo/espacio premium para comunicar estudio consolidado.</p>
+                  </div>
+                  <div class="note-card">
+                    <strong>Uso</strong>
+                    <p>Primera impresión para venta, deck comercial o micrositio de captación.</p>
+                  </div>
+                </div>
+              </article>
+
+              <article class="slide slide-2">
+                <div class="slide-media" style="background-image:url('https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=80');">
+                  <div class="slide-media-content">
+                    <small>Systemized delivery</small>
+                    <strong>De la propuesta al deploy con una sola columna vertebral.</strong>
+                  </div>
+                </div>
+                <div class="slide-notes">
+                  <div class="note-card">
+                    <strong>Lectura visual</strong>
+                    <p>El carrusel sirve para alternar entre producto, método y cultura de ejecución sin recargar texto.</p>
+                  </div>
+                  <div class="note-card">
+                    <strong>Detalle premium</strong>
+                    <p>Fondos fotográficos con overlays sobrios para elevar percepción sin caer en look genérico SaaS.</p>
+                  </div>
+                </div>
+              </article>
+
+              <article class="slide slide-3">
+                <div class="slide-media" style="background-image:url('https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1200&q=80');">
+                  <div class="slide-media-content">
+                    <small>Client-facing confidence</small>
+                    <strong>La suite también vende criterio hacia afuera.</strong>
+                  </div>
+                </div>
+                <div class="slide-notes">
+                  <div class="note-card">
+                    <strong>Mensaje</strong>
+                    <p>No es solo una librería de skills: es una forma de operar con más consistencia técnica y comercial.</p>
+                  </div>
+                  <div class="note-card">
+                    <strong>Conversión</strong>
+                    <p>Ideal para cerrar leads que valoran estructura, diseño y execution quality.</p>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <div class="carousel-dots" aria-label="Seleccion de slide">
+              <label for="slide-1"></label>
+              <label for="slide-2"></label>
+              <label for="slide-3"></label>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Sistema instalado</span>
+          <h2>Un stack de criterio que ya viene curado.</h2>
+        </div>
+        <p>
+          La promesa no es “más IA”; es menos improvisación. Cada skill empuja hacia entregables
+          más consistentes, menos retrabajo y mejor lectura del proyecto.
+        </p>
+      </div>
+
+      <div class="curated-grid">
+        <article class="large-panel">
+          <span class="eyebrow">Qué incluye</span>
+          <h3>Arquitectura, diseño, calidad y negocio bajo un mismo sistema de operación.</h3>
+          <ul class="panel-list">
+            <li>Bootstrap de proyectos con memoria, mapa del repo y reglas listas para usar.</li>
+            <li>Disciplinas con gates: testing, comprobación de producción y minimalismo verificable.</li>
+            <li>Ritmo de mantenimiento con ADRs, releases del harness y ciclo de learnings.</li>
+          </ul>
+        </article>
+
+        <aside class="stack-panel">
+          <div class="mini-stat">
+            <strong>39</strong>
+            <span>skills instaladas entre dominio, meta y opt-in</span>
+          </div>
+          <div class="mini-stat">
+            <strong>20/20</strong>
+            <span>readiness visualizado como señal de disciplina operativa</span>
+          </div>
+          <div class="mini-stat">
+            <strong>v3.4</strong>
+            <span>release del harness con historial, criterios y seguimiento</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section container" id="contenido">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Contenido curado</span>
+          <h2>Posts y piezas para contar el valor del estudio con profundidad.</h2>
+        </div>
+        <p>
+          Estas tarjetas simulan un bloque editorial real: artículos, casos, manifiestos y piezas
+          estratégicas para reforzar una percepción premium.
+        </p>
+      </div>
+
+      <div class="content-grid">
+        <article class="post-card">
+          <div class="post-image" style="background-image:url('https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1000&q=80');"></div>
+          <div class="post-content">
+            <div class="post-meta"><span>Manifiesto</span><span>7 min</span></div>
+            <h3>Cómo convertir una suite de skills en una promesa comercial real</h3>
+            <p>Una narrativa sobre rigor, consistencia y confianza para estudios que venden más que horas.</p>
+          </div>
+        </article>
+
+        <article class="post-card">
+          <div class="post-image" style="background-image:url('https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1000&q=80');"></div>
+          <div class="post-content">
+            <div class="post-meta"><span>Case note</span><span>4 min</span></div>
+            <h3>Qué cambia cuando el agente deja de improvisar stack y decisiones</h3>
+            <p>Menos deuda operativa, mejores cierres y una ejecución más sobria frente al cliente.</p>
+          </div>
+        </article>
+
+        <article class="post-card">
+          <div class="post-image" style="background-image:url('https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1000&q=80');"></div>
+          <div class="post-content">
+            <div class="post-meta"><span>Studio memo</span><span>5 min</span></div>
+            <h3>Diseño premium no es solo UI: también es método, claridad y cierre</h3>
+            <p>Una pieza más estratégica para conectar branding del estudio con calidad de delivery.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="testimonios">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Testimoniales</span>
+          <h2>Confianza de equipos que necesitan verse tan sólidos como trabajan.</h2>
+        </div>
+        <p>Simulación de prueba social para una landing high-end: sobria, concreta y orientada a decisión.</p>
+      </div>
+
+      <div class="testimonial-grid">
+        <article class="testimonial">
+          <div class="testimonial-content">
+            <span class="quote-mark">"</span>
+            <p>La suite no solo ordenó al agente. También nos ayudó a vender una metodología más madura frente al cliente enterprise.</p>
+            <div class="person">
+              <img class="avatar" src="https://images.unsplash.com/photo-1544723795-3fb6469f5b39?auto=format&fit=crop&w=200&q=80" alt="Avatar 1">
+              <div>
+                <strong>Lucía Hernández</strong>
+                <div class="testimonial-role">COO · estudio digital boutique</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial">
+          <div class="testimonial-content">
+            <span class="quote-mark">"</span>
+            <p>Pasamos de prompts sueltos a una forma de operar. Eso se nota tanto en el repo como en la presentación comercial.</p>
+            <div class="person">
+              <img class="avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80" alt="Avatar 2">
+              <div>
+                <strong>David Molina</strong>
+                <div class="testimonial-role">CTO · software studio</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial">
+          <div class="testimonial-content">
+            <span class="quote-mark">"</span>
+            <p>Nos dio una base más elegante para onboarding interno y una narrativa mucho más premium para explicar cómo trabajamos.</p>
+            <div class="person">
+              <img class="avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80" alt="Avatar 3">
+              <div>
+                <strong>Andrea Cárdenas</strong>
+                <div class="testimonial-role">Head of Delivery · product partner</div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="recomendaciones">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Recomendaciones</span>
+          <h2>Qué destacar si esta landing va a representar al estudio.</h2>
+        </div>
+        <p>Bloque útil para evaluar mensaje, posicionamiento y jerarquía antes de entrar a producción.</p>
+      </div>
+
+      <div class="recommendation-grid">
+        <article class="recommendation-card">
+          <div class="pill-row">
+            <span class="pill">Posicionamiento</span>
+            <span class="pill">Brand</span>
+          </div>
+          <h3>Hablar de “criterio instalado” diferencia más que hablar de IA.</h3>
+          <ul>
+            <li>Evita lenguaje genérico de automatización.</li>
+            <li>Reforzar disciplina, consistencia y nivel de entrega.</li>
+            <li>Buen fit para venta B2B high-ticket.</li>
+          </ul>
+        </article>
+
+        <article class="recommendation-card">
+          <div class="pill-row">
+            <span class="pill">Conversión</span>
+            <span class="pill">UX</span>
+          </div>
+          <h3>La estructura editorial sostiene mejor una percepción premium que una grilla de features.</h3>
+          <ul>
+            <li>Mezclar método, prueba social y piezas de contenido.</li>
+            <li>El hero con carrusel ayuda a modular el relato sin recargar copy.</li>
+            <li>CTA principal siempre visible y uno secundario contextual.</li>
+          </ul>
+        </article>
+
+        <article class="recommendation-card">
+          <div class="pill-row">
+            <span class="pill">Producción</span>
+            <span class="pill">Roadmap</span>
+          </div>
+          <h3>Para pasar a versión real, faltaría conectar CMS, analytics y formulario.</h3>
+          <ul>
+            <li>Hook real para newsletter o lead magnet.</li>
+            <li>Datos reales en testimonios y casos.</li>
+            <li>Mapa y redes conectadas a presencia pública del estudio.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="mapa">
+      <div class="map-wrap">
+        <div class="map-copy">
+          <span class="eyebrow">Mapa y presencia</span>
+          <h2>Un estudio premium también se ancla en lugar, ritmo y cercanía.</h2>
+          <p>
+            Este módulo simula una sección de ubicación o presencia híbrida. Puede usarse para
+            mostrar oficina, cobertura regional o hubs de colaboración remota.
+          </p>
+          <div class="pill-row">
+            <span class="pill">LatAm + US clients</span>
+            <span class="pill">Remote-first delivery</span>
+            <span class="pill">Workshops y discovery</span>
+          </div>
+        </div>
+
+        <div class="map-card">
+          <div class="map-overlay">
+            <strong>Base de operación</strong>
+            <p>Caracas · Ciudad de México · remoto para equipos que necesitan estructura, diseño y execution quality.</p>
+            <p>Horarios de workshops: Lun - Vie / 9:00 a 18:00 · kickoff y handoff con material documentado.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="suscripcion">
+      <div class="newsletter">
+        <div>
+          <span class="eyebrow">Suscripción</span>
+          <h2>Recibe updates de la suite, releases del harness y nuevas referencias.</h2>
+          <p>
+            Un bloque de newsletter más premium que promocional: pensado para conservar
+            la sensación de estudio-curator y no de growth genérico.
+          </p>
+        </div>
+
+        <form class="newsletter-form">
+          <input type="email" placeholder="Tu correo profesional">
+          <button class="btn btn-primary" type="button">Suscribirme</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container" id="contacto">
+    <div class="footer-grid">
+      <div>
+        <div class="brand">
+          <span class="brand-mark">SD</span>
+          <span>Suite Dev Studio</span>
+        </div>
+        <p class="footer-note">
+          Sistema operativo de skills para estudios de software que quieren entregar con más orden,
+          mejor presencia y menos improvisación.
+        </p>
+        <div class="socials">
+          <a href="#" aria-label="Instagram">Ig</a>
+          <a href="#" aria-label="LinkedIn">In</a>
+          <a href="#" aria-label="X">X</a>
+          <a href="#" aria-label="Behance">Be</a>
+        </div>
+      </div>
+
+      <div>
+        <h4>Explorar</h4>
+        <ul>
+          <li><a href="#skills">Skills instaladas</a></li>
+          <li><a href="#contenido">Contenido</a></li>
+          <li><a href="#testimonios">Testimonios</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Framework</h4>
+        <ul>
+          <li>Project memory</li>
+          <li>Harness test</li>
+          <li>Decision ladder</li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li>hola@suitedevstudio.dev</li>
+          <li>Workshops privados</li>
+          <li>Implementación guiada</li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

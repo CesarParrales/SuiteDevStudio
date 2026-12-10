@@ -18,8 +18,12 @@ req install-local.sh
 req docs/releases/harness-v3.4.md
 req docs/harness-quarterly-2026-06.md
 req docs/evaluation-ponytail.md
+req docs/evaluation-unslop.md
+req docs/evaluation-egm.md
 req templates/cursor/minimal-code.mdc
 req skills/vibe-coding-token-optimization/references/decision-ladder.md
+req skills/ui-audit/references/polish-passes.md
+req skills/harness-template/references/drift-report.md
 req scripts/tag-harness-release.sh
 req scripts/collect-learnings.sh
 req scripts/learnings_merge.py

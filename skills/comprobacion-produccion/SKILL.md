@@ -66,6 +66,9 @@ Según el tipo de cambio, ejecutar o proponer en este orden lógico (omite lo no
 - Regla corta: llamada externa en request con límite 1–5 s; si puede superar ~1 s → cola;
   backoff creciente y ≤3 reintentos con usuario esperando (`web-architecture/references/external-calls.md`).
 - Tamaño de assets y carga bajo conexiones reales o staging representativo.
+- Go-live o campaña con tráfico esperado: load test k6 contra **staging** con thresholds del SLO
+  (`performance-web` → `references/load-k6.md`); exit ≠ 0 = gate en `Falta`. Sin staging, el load
+  test queda en `Falta` — nunca se dispara contra producción ni hosting compartido para "cumplir".
 
 ### 1.4 Configuración y despliegue
 

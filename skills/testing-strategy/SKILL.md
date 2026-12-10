@@ -63,6 +63,7 @@ Estrategia completa de testing para proyectos web y mobile.
 | Feature nueva con criterios de negocio | Behaviour (AC → RED → GREEN) | `references/behaviour-harness.md` |
 | Invariante de muchos inputs (opt-in) | Propiedad, si el proyecto ya tiene librería | `references/behaviour-harness.md` § Propiedades |
 | Suite existente con tests sospechosos de bajo valor (duplicados, sin aserciones, greps de fuente) | Auditoría con evidencia, solo-lectura hasta lote aprobado | `references/test-audit.md` |
+| Validar SLO de latencia/errores bajo tráfico (go-live, campaña, capacity) | Load (k6, staging only) | `performance-web` → `references/load-k6.md` |
 
 ---
 

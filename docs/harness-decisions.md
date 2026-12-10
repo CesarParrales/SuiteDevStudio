@@ -324,6 +324,40 @@ Registro FF-4: decisiones que afectan skills, CI y proyectos cliente. Formato AD
 
 ---
 
+## ADR-H020 — Señales Unslop destiladas (suite nativa)
+
+**Fecha:** 2026-12-10  
+**Estado:** aceptado
+
+**Contexto:** Unslop (CC BY 4.0) ofrece auditoría anti-slop y pasadas de pulido; instalar el plugin duplicaría `ui-audit`/`ui-web-modern` y añadiría video/generación de imágenes fuera del harness.
+
+**Decisión:**
+
+- Ampliar `ui-audit/references/ai-slop.md` y añadir `polish-passes.md`
+- Sin plugin; crédito CC BY en evaluation + references
+- `docs/evaluation-unslop.md`
+
+**Consecuencias:** Auditorías UI con señales más accionables; pulido ordenado post-audit.
+
+---
+
+## ADR-H021 — Goldfish + drift (inspiración EGM, suite nativa)
+
+**Fecha:** 2026-12-10  
+**Estado:** aceptado
+
+**Contexto:** Elephant-Goldfish Model (Apache-2.0) mejora revisión de specs con subagentes sin contexto de chat y drift doc↔código; el plugin completo es demasiado pesado frente a Kiro/`work-spec` y el verifier existente.
+
+**Decisión:**
+
+- Extender `work-spec.md` con § Goldfish y `drift-report.md`
+- Ampliar `templates/cursor/agents/verifier.md`
+- Sin plugin; `docs/evaluation-egm.md`
+
+**Consecuencias:** Cierre de feature grande con ojos frescos; drift opt-in sin segunda pipeline.
+
+---
+
 ## Plantilla (nueva decisión)
 
 ```markdown

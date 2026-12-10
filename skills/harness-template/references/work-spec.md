@@ -60,6 +60,22 @@ Antes de declarar lista una feature grande o un bug crítico, una pasada distint
 
 Plantilla de subagente Cursor (solo lectura): `templates/cursor/agents/verifier.md`. En un proyecto: `install-local.sh --project <ruta> --init-verifier`. Si el archivo no está instalado, la pasada se hace igual con estos cuatro pasos.
 
+## Goldfish (ojos frescos)
+
+Inspirado en [Elephant-Goldfish Model](https://github.com/google/elephant-goldfish-model) (Apache-2.0). No se instala el plugin. Aplica al **cerrar** feature grande o bug crítico, o al pedir “revisar el spec sin el chat”.
+
+Regla: quien revisa **no** hereda el hilo de implementación. Preferir subagente fresco (`verifier`) o sesión nueva. Entrada = pedido + spec + archivos enlazados del repo; no el historial de decisiones del chat.
+
+Checklist mínima (solo lectura):
+
+1. **Comprensión:** parafrasear en 3–5 frases qué hace el diseño y qué queda fuera. Si no se puede sin inventar, el spec no es autocontenido.
+2. **Huecos:** supuestos no escritos, criterios Given/When/Then faltantes, contradicciones con el código citado.
+3. **Encaje con el repo:** rutas/símbolos del spec existen; el plan de implementación no pide un build/test que el proyecto no tiene.
+4. **Readiness:** cada tarea del plan tiene resultado verificable; riesgos (datos, auth, carga) nombrados o marcados explícitamente como fuera de alcance.
+5. **Informe:** hallazgos con citas (sección o cita corta). No editar. Quien implementó resuelve después.
+
+Drift doc↔código (carpeta de diseños/arquitectura): ver [drift-report.md](drift-report.md).
+
 ## Tests de propiedades (opt-in)
 
 Solo cuando el criterio es una regla que debe cumplirse para muchos inputs (importes, permisos, transiciones de estado) y unos pocos ejemplos no cubren el espacio.

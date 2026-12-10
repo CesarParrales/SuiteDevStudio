@@ -1,0 +1,1144 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Suite Dev Studio - Premium Landing References</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f4efe6;
+      --bg-soft: #fbf8f2;
+      --paper: rgba(255,255,255,0.72);
+      --paper-strong: rgba(255,255,255,0.88);
+      --line: rgba(54, 45, 27, 0.12);
+      --line-strong: rgba(54, 45, 27, 0.2);
+      --text: #211c15;
+      --muted: #6e6353;
+      --primary: #8d5f2a;
+      --accent: #355b58;
+      --sand: #dbc9af;
+      --space-1: 4px;
+      --space-2: 8px;
+      --space-3: 12px;
+      --space-4: 16px;
+      --space-5: 24px;
+      --space-6: 32px;
+      --space-7: 48px;
+      --space-8: 64px;
+      --space-9: 96px;
+      --radius-sm: 12px;
+      --radius-md: 22px;
+      --radius-lg: 30px;
+      --shadow: 0 24px 60px rgba(64, 45, 20, 0.08);
+      --max: 1180px;
+      --header-height: 88px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: "Manrope", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top left, rgba(141,95,42,0.07), transparent 24%),
+        radial-gradient(circle at 85% 10%, rgba(53,91,88,0.08), transparent 18%),
+        linear-gradient(180deg, #f7f2ea 0%, #f1ebdf 100%);
+      line-height: 1.62;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; }
+    .container { width: min(var(--max), calc(100vw - 32px)); margin: 0 auto; }
+    .section { padding: var(--space-8) 0; }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      color: var(--muted);
+      background: rgba(255,255,255,0.56);
+      border: 1px solid var(--line);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-size: 12px;
+    }
+    .eyebrow::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: var(--accent);
+      box-shadow: 0 0 0 6px rgba(53,91,88,0.08);
+    }
+
+    h1, h2, h3, h4 {
+      margin: 0;
+      font-family: "Alegreya", serif;
+      line-height: 1.02;
+      letter-spacing: -0.03em;
+    }
+    h1 {
+      font-size: clamp(44px, 7vw, 84px);
+      max-width: 10.2ch;
+      margin-top: var(--space-5);
+    }
+    h2 {
+      font-size: clamp(32px, 5vw, 54px);
+      max-width: 11ch;
+    }
+    h3 { font-size: clamp(22px, 3vw, 34px); }
+    p {
+      margin: 0;
+      color: var(--muted);
+      max-width: 70ch;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      backdrop-filter: blur(12px);
+      background: rgba(247, 242, 234, 0.82);
+      border-bottom: 1px solid rgba(54,45,27,0.08);
+    }
+    .nav {
+      min-height: var(--header-height);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-5);
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      font-weight: 700;
+    }
+    .brand-mark {
+      width: 46px;
+      height: 46px;
+      border-radius: 14px;
+      display: grid;
+      place-items: center;
+      font-family: "Alegreya", serif;
+      font-size: 18px;
+      color: #fff;
+      background: linear-gradient(135deg, #355b58, #8d5f2a);
+    }
+    .brand-copy strong {
+      display: block;
+      font-family: "Alegreya", serif;
+      font-size: 22px;
+      line-height: 1;
+    }
+    .brand-copy span {
+      display: block;
+      color: var(--muted);
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-top: 5px;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+      color: var(--muted);
+      font-size: 15px;
+    }
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 0 18px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      font-weight: 700;
+      transition: transform .22s ease, background .22s ease, border-color .22s ease;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary {
+      background: var(--text);
+      color: #f8f3eb;
+    }
+    .btn-secondary {
+      background: rgba(255,255,255,0.52);
+      color: var(--text);
+      border-color: rgba(54,45,27,0.12);
+    }
+
+    #nav-toggle,
+    #ref-slide-1,
+    #ref-slide-2,
+    #ref-slide-3 { display: none; }
+
+    .hamburger {
+      display: none;
+      width: 48px;
+      height: 48px;
+      border-radius: 999px;
+      border: 1px solid rgba(54,45,27,0.12);
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      background: rgba(255,255,255,0.52);
+    }
+    .hamburger span,
+    .hamburger span::before,
+    .hamburger span::after {
+      content: "";
+      display: block;
+      width: 18px;
+      height: 2px;
+      border-radius: 2px;
+      background: var(--text);
+      position: relative;
+      transition: transform .2s ease, opacity .2s ease;
+    }
+    .hamburger span::before { position: absolute; top: -6px; }
+    .hamburger span::after { position: absolute; top: 6px; }
+
+    .hero {
+      padding: 42px 0 28px;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--space-6);
+      align-items: end;
+    }
+    .hero-copy p {
+      margin-top: var(--space-5);
+      font-size: 18px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: var(--space-6);
+    }
+
+    .hero-rail {
+      margin-top: var(--space-7);
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .hero-rail article {
+      padding: 18px;
+      border-radius: 20px;
+      background: rgba(255,255,255,0.48);
+      border: 1px solid rgba(54,45,27,0.09);
+      box-shadow: var(--shadow);
+    }
+    .hero-rail strong {
+      display: block;
+      margin-bottom: 8px;
+      color: var(--text);
+      font-size: 15px;
+    }
+
+    .carousel-shell {
+      padding: 22px;
+      border-radius: 32px;
+      background: rgba(255,255,255,0.54);
+      border: 1px solid rgba(54,45,27,0.08);
+      box-shadow: var(--shadow);
+    }
+    .carousel-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 14px;
+    }
+    .carousel-head strong {
+      font-family: "Alegreya", serif;
+      font-size: 18px;
+    }
+    .carousel-head span {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .slides {
+      position: relative;
+      min-height: 620px;
+    }
+    .slide {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity .35s ease;
+      display: grid;
+      grid-template-rows: 420px auto;
+      gap: 16px;
+    }
+    .slide-media {
+      position: relative;
+      overflow: hidden;
+      border-radius: 24px;
+      background-color: #ddd;
+      background-size: cover;
+      background-position: center;
+      border: 1px solid rgba(54,45,27,0.09);
+    }
+    .slide-media::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(255,255,255,0) 38%, rgba(33,28,21,0.68) 100%);
+    }
+    .slide-copy {
+      position: absolute;
+      left: 24px;
+      right: 24px;
+      bottom: 24px;
+      z-index: 2;
+      display: grid;
+      gap: 8px;
+      color: #faf6ef;
+    }
+    .slide-copy small {
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      font-size: 11px;
+      color: rgba(250,246,239,0.72);
+    }
+    .slide-copy strong {
+      font-family: "Alegreya", serif;
+      font-size: 30px;
+      max-width: 12ch;
+      line-height: 1;
+    }
+    .slide-notes {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+    .note {
+      padding: 18px;
+      border-radius: 18px;
+      background: rgba(255,255,255,0.66);
+      border: 1px solid rgba(54,45,27,0.08);
+    }
+    .note strong {
+      display: block;
+      margin-bottom: 6px;
+      color: var(--text);
+      font-size: 14px;
+    }
+    .note p { font-size: 14px; }
+
+    #ref-slide-1:checked ~ .hero-grid .slide-1,
+    #ref-slide-2:checked ~ .hero-grid .slide-2,
+    #ref-slide-3:checked ~ .hero-grid .slide-3 {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .carousel-dots {
+      display: flex;
+      gap: 10px;
+      margin-top: 18px;
+    }
+    .carousel-dots label {
+      width: 42px;
+      height: 10px;
+      border-radius: 999px;
+      background: rgba(54,45,27,0.14);
+      cursor: pointer;
+      transition: background .2s ease;
+    }
+    #ref-slide-1:checked ~ .hero-grid .carousel-dots label[for="ref-slide-1"],
+    #ref-slide-2:checked ~ .hero-grid .carousel-dots label[for="ref-slide-2"],
+    #ref-slide-3:checked ~ .hero-grid .carousel-dots label[for="ref-slide-3"] {
+      background: var(--accent);
+    }
+
+    .section-head {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      align-items: end;
+      gap: var(--space-5);
+      margin-bottom: var(--space-6);
+    }
+    .section-head p { max-width: 56ch; }
+
+    .editorial-grid {
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: var(--space-5);
+    }
+    .feature-story,
+    .reference-stack,
+    .post-card,
+    .testimonial,
+    .recommendation,
+    .map-card,
+    .newsletter,
+    .footer-shell {
+      border-radius: 28px;
+      background: rgba(255,255,255,0.58);
+      border: 1px solid rgba(54,45,27,0.08);
+      box-shadow: var(--shadow);
+    }
+    .feature-story {
+      min-height: 420px;
+      padding: 28px;
+      display: grid;
+      align-content: end;
+      gap: 16px;
+      background:
+        linear-gradient(180deg, rgba(255,255,255,0.06), rgba(33,28,21,0.82)),
+        url("https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1200&q=80") center/cover;
+      color: #faf6ef;
+    }
+    .feature-story p,
+    .feature-story li { color: rgba(250,246,239,0.84); }
+    .feature-story ul {
+      margin: 0;
+      padding-left: 18px;
+      display: grid;
+      gap: 8px;
+      max-width: 52ch;
+    }
+
+    .reference-stack {
+      padding: 20px;
+      display: grid;
+      gap: 14px;
+    }
+    .reference-item {
+      padding: 18px;
+      border-radius: 18px;
+      background: rgba(255,255,255,0.52);
+      border: 1px solid rgba(54,45,27,0.07);
+      display: grid;
+      gap: 6px;
+    }
+    .reference-item strong {
+      color: var(--text);
+      font-size: 15px;
+    }
+    .reference-item span {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .post-grid,
+    .testimonial-grid,
+    .recommendation-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: var(--space-5);
+    }
+    .post-card,
+    .testimonial,
+    .recommendation {
+      overflow: hidden;
+    }
+    .post-cover {
+      height: 240px;
+      background-size: cover;
+      background-position: center;
+    }
+    .post-body,
+    .testimonial-body,
+    .recommendation-body {
+      padding: 20px;
+      display: grid;
+      gap: 10px;
+    }
+    .meta,
+    .role,
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 12px;
+      color: var(--muted);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .tag {
+      padding: 7px 10px;
+      border-radius: 999px;
+      background: rgba(255,255,255,0.52);
+      border: 1px solid rgba(54,45,27,0.1);
+      font-size: 13px;
+      text-transform: none;
+      letter-spacing: 0;
+    }
+
+    .testimonial {
+      min-height: 320px;
+      position: relative;
+    }
+    .quote {
+      font-family: "Alegreya", serif;
+      font-size: 74px;
+      line-height: .78;
+      color: rgba(141,95,42,0.18);
+    }
+    .person {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-top: 8px;
+    }
+    .avatar {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    .recommendation {
+      min-height: 262px;
+    }
+    .recommendation ul {
+      margin: 0;
+      padding-left: 18px;
+      display: grid;
+      gap: 10px;
+      color: var(--muted);
+    }
+
+    .map-wrap {
+      display: grid;
+      grid-template-columns: .9fr 1.1fr;
+      gap: var(--space-5);
+      align-items: stretch;
+    }
+    .map-copy {
+      display: grid;
+      gap: 18px;
+      align-content: center;
+    }
+    .map-card {
+      min-height: 460px;
+      position: relative;
+      overflow: hidden;
+      background:
+        linear-gradient(180deg, rgba(255,255,255,0), rgba(33,28,21,0.46)),
+        url("https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1400&q=80") center/cover;
+    }
+    .map-overlay {
+      position: absolute;
+      inset: auto 22px 22px 22px;
+      padding: 18px;
+      border-radius: 20px;
+      background: rgba(252,248,240,0.78);
+      border: 1px solid rgba(54,45,27,0.1);
+      display: grid;
+      gap: 10px;
+      backdrop-filter: blur(10px);
+    }
+
+    .newsletter {
+      padding: 34px;
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: var(--space-5);
+      align-items: center;
+      background:
+        radial-gradient(circle at top right, rgba(53,91,88,0.08), transparent 22%),
+        rgba(255,255,255,0.62);
+    }
+    .newsletter-form {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 12px;
+    }
+    .newsletter input {
+      min-height: 52px;
+      border-radius: 999px;
+      border: 1px solid rgba(54,45,27,0.12);
+      background: rgba(255,255,255,0.78);
+      padding: 0 18px;
+      font: inherit;
+      color: var(--text);
+      outline: none;
+    }
+
+    footer { padding: 0 0 34px; }
+    .footer-shell {
+      padding: 28px;
+      display: grid;
+      grid-template-columns: 1.2fr .8fr .8fr .8fr;
+      gap: 22px;
+    }
+    .footer-shell h4 {
+      font-size: 15px;
+      margin-bottom: 12px;
+    }
+    .footer-shell ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 10px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .socials {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 16px;
+    }
+    .socials a {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: rgba(255,255,255,0.7);
+      border: 1px solid rgba(54,45,27,0.1);
+      color: var(--text);
+      font-weight: 700;
+    }
+    .footer-note {
+      margin-top: 16px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    @media (max-width: 1080px) {
+      .hero-grid,
+      .editorial-grid,
+      .map-wrap,
+      .newsletter,
+      .footer-shell {
+        grid-template-columns: 1fr;
+      }
+      .post-grid,
+      .testimonial-grid,
+      .recommendation-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 840px) {
+      .nav-links,
+      .nav-actions .btn-secondary {
+        display: none;
+      }
+      .hamburger { display: inline-flex; }
+      .mobile-menu {
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height .25s ease;
+      }
+      #nav-toggle:checked ~ .topbar .mobile-menu {
+        max-height: 360px;
+        padding-bottom: 16px;
+      }
+      #nav-toggle:checked ~ .topbar .hamburger span {
+        background: transparent;
+      }
+      #nav-toggle:checked ~ .topbar .hamburger span::before {
+        transform: translateY(6px) rotate(45deg);
+      }
+      #nav-toggle:checked ~ .topbar .hamburger span::after {
+        transform: translateY(-6px) rotate(-45deg);
+      }
+      .mobile-menu nav {
+        display: grid;
+        gap: 12px;
+        padding-top: 8px;
+      }
+      .mobile-menu a {
+        padding: 14px 0;
+        border-top: 1px solid rgba(54,45,27,0.1);
+        color: var(--muted);
+      }
+      .hero-rail,
+      .slide-notes,
+      .post-grid,
+      .testimonial-grid,
+      .recommendation-grid,
+      .newsletter-form {
+        grid-template-columns: 1fr;
+      }
+      .slides { min-height: 680px; }
+    }
+
+    @media (max-width: 620px) {
+      .section { padding: var(--space-7) 0; }
+      h1 { font-size: clamp(38px, 14vw, 58px); }
+      .slides { min-height: 730px; }
+      .slide { grid-template-rows: 320px auto; }
+      .carousel-shell,
+      .newsletter,
+      .footer-shell,
+      .map-overlay {
+        padding-left: 18px;
+        padding-right: 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <input type="checkbox" id="nav-toggle">
+  <div class="topbar">
+    <div class="container nav">
+      <a class="brand" href="#top">
+        <span class="brand-mark">SD</span>
+        <span class="brand-copy">
+          <strong>Suite Dev Studio</strong>
+          <span>references-first direction</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Principal">
+        <a href="#referencias">Referencias</a>
+        <a href="#posts">Posts</a>
+        <a href="#testimonios">Testimonios</a>
+        <a href="#recomendaciones">Recomendaciones</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn btn-secondary" href="#mapa">Ver mapa</a>
+        <a class="btn btn-primary" href="#suscripcion">Suscribirme</a>
+        <label class="hamburger" for="nav-toggle" aria-label="Abrir menu">
+          <span></span>
+        </label>
+      </div>
+    </div>
+
+    <div class="container mobile-menu">
+      <nav aria-label="Menu movil">
+        <a href="#referencias">Referencias</a>
+        <a href="#posts">Posts</a>
+        <a href="#testimonios">Testimonios</a>
+        <a href="#recomendaciones">Recomendaciones</a>
+        <a href="#mapa">Mapa</a>
+        <a href="#suscripcion">Suscripción</a>
+      </nav>
+    </div>
+  </div>
+
+  <main id="top">
+    <section class="hero container">
+      <input type="radio" id="ref-slide-1" name="ref-slides" checked>
+      <input type="radio" id="ref-slide-2" name="ref-slides">
+      <input type="radio" id="ref-slide-3" name="ref-slides">
+
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Editorial luxury interface</span>
+          <h1>Diseño, documentación y delivery como una sola narrativa.</h1>
+          <p>
+            Esta versión propone una dirección premium más serena y editorial: referencias,
+            decisiones y contenido largo como centro de la experiencia. [HIPOTESIS] Ideal para
+            un estudio que quiere verse estratégico, sobrio y curatorial.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#referencias">Explorar referencias</a>
+            <a class="btn btn-secondary" href="#posts">Leer manifiesto</a>
+          </div>
+
+          <div class="hero-rail">
+            <article>
+              <strong>Más lectura, menos ruido</strong>
+              <p>El layout favorece una percepción de criterio, calma y profundidad.</p>
+            </article>
+            <article>
+              <strong>Sensación de estudio curador</strong>
+              <p>No grita “producto SaaS”; se acerca más a un despacho premium.</p>
+            </article>
+            <article>
+              <strong>Diseño para confianza</strong>
+              <p>Ideal para vender estrategia, arquitectura y acompañamiento.</p>
+            </article>
+          </div>
+        </div>
+
+        <div>
+          <div class="carousel-shell">
+            <div class="carousel-head">
+              <div>
+                <strong>Hero con carrusel</strong>
+                <span>Más editorial, menos dashboard-like</span>
+              </div>
+              <span>01 / 03</span>
+            </div>
+
+            <div class="slides">
+              <article class="slide slide-1">
+                <div class="slide-media" style="background-image:url('https://images.unsplash.com/photo-1497366412874-3415097a27e7?auto=format&fit=crop&w=1200&q=80');">
+                  <div class="slide-copy">
+                    <small>Reference-driven studio</small>
+                    <strong>La estética acompaña al método, no lo disfraza.</strong>
+                  </div>
+                </div>
+                <div class="slide-notes">
+                  <div class="note">
+                    <strong>Visual language</strong>
+                    <p>Papel, serif con carácter y fotografía editorial para transmitir madurez y lectura larga.</p>
+                  </div>
+                  <div class="note">
+                    <strong>Uso sugerido</strong>
+                    <p>Landing institucional, deck-site o home de estudio con enfoque consultivo.</p>
+                  </div>
+                </div>
+              </article>
+
+              <article class="slide slide-2">
+                <div class="slide-media" style="background-image:url('https://images.unsplash.com/photo-1497215842964-222b430dc094?auto=format&fit=crop&w=1200&q=80');">
+                  <div class="slide-copy">
+                    <small>Calm authority</small>
+                    <strong>Una presencia visual que sugiere oficio antes que velocidad.</strong>
+                  </div>
+                </div>
+                <div class="slide-notes">
+                  <div class="note">
+                    <strong>Clave de marca</strong>
+                    <p>La suavidad del layout ayuda a que la densidad documental no se sienta técnica de más.</p>
+                  </div>
+                  <div class="note">
+                    <strong>Comparativa</strong>
+                    <p>Más adecuada si quieres elevar percepción de consultoría o dirección creativa.</p>
+                  </div>
+                </div>
+              </article>
+
+              <article class="slide slide-3">
+                <div class="slide-media" style="background-image:url('https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80');">
+                  <div class="slide-copy">
+                    <small>Premium content systems</small>
+                    <strong>El contenido se vuelve parte del producto visual.</strong>
+                  </div>
+                </div>
+                <div class="slide-notes">
+                  <div class="note">
+                    <strong>Fortaleza</strong>
+                    <p>La sección de posts y manifiestos puede tener un papel protagónico sin romper la homepage.</p>
+                  </div>
+                  <div class="note">
+                    <strong>Conversión</strong>
+                    <p>Convierte mejor con leads que valoran pensamiento, claridad y estructura.</p>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <div class="carousel-dots">
+              <label for="ref-slide-1"></label>
+              <label for="ref-slide-2"></label>
+              <label for="ref-slide-3"></label>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="referencias">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">References first</span>
+          <h2>La homepage como índice de criterio y no solo como catálogo.</h2>
+        </div>
+        <p>
+          Esta dirección visual pone a las referencias y artefactos del estudio al frente: mapa de código,
+          ADRs, decision ladder, briefs y piezas editoriales como parte del valor percibido.
+        </p>
+      </div>
+
+      <div class="editorial-grid">
+        <article class="feature-story">
+          <span class="eyebrow">Historia visual</span>
+          <h3>Una landing que se siente más despacho estratégico que producto genérico.</h3>
+          <ul>
+            <li>Jerarquía tipográfica y ritmo vertical para narrativa larga.</li>
+            <li>Menos emphasis en métricas, más emphasis en pensamiento y método.</li>
+            <li>Buen encaje para servicios premium, workshops y acompañamiento técnico.</li>
+          </ul>
+        </article>
+
+        <aside class="reference-stack">
+          <div class="reference-item">
+            <strong>Code Map</strong>
+            <span>Mapa editorial del sistema y del repo para orientar decisiones.</span>
+          </div>
+          <div class="reference-item">
+            <strong>Architecture README</strong>
+            <span>ADRs, límites y estructura como demostración de oficio.</span>
+          </div>
+          <div class="reference-item">
+            <strong>Decision Ladder</strong>
+            <span>Minimalismo verificable como rasgo cultural y técnico.</span>
+          </div>
+          <div class="reference-item">
+            <strong>Harness Release Notes</strong>
+            <span>Evidencia de evolución, mantenimiento y continuidad del sistema.</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section container" id="posts">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Posts & contenido</span>
+          <h2>Un bloque editorial para convertir documentación en marca.</h2>
+        </div>
+        <p>
+          Simulación de home con piezas largas. Sirve para valorar si el estudio quiere
+          verse como operador técnico o como referente de criterio.
+        </p>
+      </div>
+
+      <div class="post-grid">
+        <article class="post-card">
+          <div class="post-cover" style="background-image:url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1000&q=80');"></div>
+          <div class="post-body">
+            <div class="meta"><span>Essay</span><span>6 min</span></div>
+            <h3>Por qué una suite de skills necesita voz editorial y no solo funciones</h3>
+            <p>Artículo de posicionamiento para explicar el sistema desde cultura de trabajo, no solo desde tooling.</p>
+          </div>
+        </article>
+
+        <article class="post-card">
+          <div class="post-cover" style="background-image:url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1000&q=80');"></div>
+          <div class="post-body">
+            <div class="meta"><span>Notes</span><span>5 min</span></div>
+            <h3>References-first: cuando la documentación también diseña producto</h3>
+            <p>Una pieza que refuerza cómo los artefactos de proceso elevan la percepción del estudio.</p>
+          </div>
+        </article>
+
+        <article class="post-card">
+          <div class="post-cover" style="background-image:url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1000&q=80');"></div>
+          <div class="post-body">
+            <div class="meta"><span>Perspective</span><span>4 min</span></div>
+            <h3>La diferencia entre verse técnico y verse verdaderamente sólido</h3>
+            <p>Contenido orientado a leads que comparan estudios por madurez, no solo por estética.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="testimonios">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Testimonios</span>
+          <h2>Prueba social más discreta, alineada a una marca premium calmada.</h2>
+        </div>
+        <p>Los testimonios se sienten más cercanos a recomendación curada que a bloque comercial agresivo.</p>
+      </div>
+
+      <div class="testimonial-grid">
+        <article class="testimonial">
+          <div class="testimonial-body">
+            <span class="quote">"</span>
+            <p>El enfoque references-first nos ayudó a explicar nuestro proceso como si fuera una metodología propia, no solo un stack de herramientas.</p>
+            <div class="person">
+              <img class="avatar" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=80" alt="Avatar 1">
+              <div>
+                <strong>María Fernanda Ruiz</strong>
+                <div class="role">Brand strategist · partner studio</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial">
+          <div class="testimonial-body">
+            <span class="quote">"</span>
+            <p>Cuando empezamos a mostrar ADRs, criterios y narrativas de decisión, el cliente percibió mucha más madurez en el delivery.</p>
+            <div class="person">
+              <img class="avatar" src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=200&q=80" alt="Avatar 2">
+              <div>
+                <strong>Julián Becerra</strong>
+                <div class="role">Lead engineer · product consultancy</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial">
+          <div class="testimonial-body">
+            <span class="quote">"</span>
+            <p>Esta versión comunica profundidad y calma. Se siente menos “tooling page” y más “estudio con pensamiento propio”.</p>
+            <div class="person">
+              <img class="avatar" src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=200&q=80" alt="Avatar 3">
+              <div>
+                <strong>Paula Méndez</strong>
+                <div class="role">Creative director · digital practice</div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="recomendaciones">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Recomendaciones</span>
+          <h2>Cuándo elegir esta dirección visual sobre la opción más operativa.</h2>
+        </div>
+        <p>Útil para comparar la personalidad de marca que quieres proyectar con la suite.</p>
+      </div>
+
+      <div class="recommendation-grid">
+        <article class="recommendation">
+          <div class="recommendation-body">
+            <div class="tags">
+              <span class="tag">Brand</span>
+              <span class="tag">Storytelling</span>
+            </div>
+            <h3>Mejor si el estudio quiere proyectar criterio, calma y profundidad.</h3>
+            <ul>
+              <li>Encaja más con servicios premium, estrategia y acompañamiento.</li>
+              <li>La serif y el ritmo editorial ayudan a diferenciar la marca.</li>
+              <li>Ideal si la documentación es parte del valor vendible.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="recommendation">
+          <div class="recommendation-body">
+            <div class="tags">
+              <span class="tag">UX</span>
+              <span class="tag">Positioning</span>
+            </div>
+            <h3>Funciona mejor cuando el usuario necesita leer y confiar, no solo escanear.</h3>
+            <ul>
+              <li>Menos ritmo de “dashboard”, más ritmo de home institucional.</li>
+              <li>Permite integrar manifiestos, posts y notas largas con naturalidad.</li>
+              <li>Sube percepción de consultoría y autoría.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="recommendation">
+          <div class="recommendation-body">
+            <div class="tags">
+              <span class="tag">Roadmap</span>
+              <span class="tag">Next step</span>
+            </div>
+            <h3>Para producción real, conviene sumar casos reales, autores y links vivos.</h3>
+            <ul>
+              <li>Transformar posts en CMS o markdown collection.</li>
+              <li>Conectar newsletter y métricas.</li>
+              <li>Usar un mapa real o una fotografía de estudio/espacio propio.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="mapa">
+      <div class="map-wrap">
+        <div class="map-copy">
+          <span class="eyebrow">Mapa & presencia</span>
+          <h2>Una capa final para hacer tangible la presencia del estudio.</h2>
+          <p>
+            La sección de mapa ayuda a equilibrar la abstracción editorial con algo más concreto:
+            ubicación, cobertura o hubs de trabajo. También puede convertirse en bloque de oficinas.
+          </p>
+          <div class="tags">
+            <span class="tag">Consultoría</span>
+            <span class="tag">Remote workshops</span>
+            <span class="tag">LatAm - US</span>
+          </div>
+        </div>
+
+        <div class="map-card">
+          <div class="map-overlay">
+            <strong>Presencia recomendada</strong>
+            <p>Ciudad de México · Bogotá · remoto para procesos de discovery, arquitectura, UX y delivery de productos digitales.</p>
+            <p>Formato sugerido: workshops por bloque, sesiones ejecutivas y documentación entregable posterior.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="suscripcion">
+      <div class="newsletter">
+        <div>
+          <span class="eyebrow">Newsletter</span>
+          <h2>Suscríbete para recibir essays, releases y referencias curadas.</h2>
+          <p>
+            El módulo de suscripción se siente más “journal” que “growth form”. Es parte de la
+            experiencia premium y de una relación más intelectual con la marca.
+          </p>
+        </div>
+
+        <form class="newsletter-form">
+          <input type="email" placeholder="Tu correo de trabajo">
+          <button class="btn btn-primary" type="button">Unirme</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container" id="contacto">
+    <div class="footer-shell">
+      <div>
+        <div class="brand">
+          <span class="brand-mark">SD</span>
+          <span class="brand-copy">
+            <strong>Suite Dev Studio</strong>
+            <span>editorial premium concept</span>
+          </span>
+        </div>
+        <p class="footer-note">
+          Una dirección visual pensada para estudios que quieren comunicar método, sensibilidad
+          y profundidad en cada capa de su presencia digital.
+        </p>
+        <div class="socials">
+          <a href="#" aria-label="Instagram">Ig</a>
+          <a href="#" aria-label="LinkedIn">In</a>
+          <a href="#" aria-label="X">X</a>
+          <a href="#" aria-label="Pinterest">Pi</a>
+        </div>
+      </div>
+
+      <div>
+        <h4>Explorar</h4>
+        <ul>
+          <li><a href="#referencias">Referencias</a></li>
+          <li><a href="#posts">Posts</a></li>
+          <li><a href="#testimonios">Testimonios</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Sistema</h4>
+        <ul>
+          <li>Architecture docs</li>
+          <li>Decision ladder</li>
+          <li>Harness release</li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li>hello@suitedevstudio.dev</li>
+          <li>Curated advisory</li>
+          <li>Design + delivery workshops</li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

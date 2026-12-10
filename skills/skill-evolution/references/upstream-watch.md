@@ -2,7 +2,7 @@
 
 Registro de fuentes de terceros que ya alimentan la suite. No se instalan como skills hermanas. Se destila lo que falta y se deja el crédito.
 
-`last_updated: 2026-11-03`
+`last_updated: 2026-12-10`
 `revisar_cada: 60 días` para las de oficio visual. El resto, 90 días, salvo que la fila diga otra cosa.
 
 ## Cómo revisar una fila
@@ -19,6 +19,8 @@ Registro de fuentes de terceros que ya alimentan la suite. No se instalan como s
 | [emilkowalski/skills](https://github.com/emilkowalski/skills) (MIT) | 2026-10-09 | 60 días | `ui-web-modern/references/motion-craft.md` | Paquete completo, Swift, Expo, prototipos |
 | [Leonxlnx/taste-skill](https://github.com/leonxlnx/taste-skill) v2 experimental (MIT) | 2026-10-09 | 60 días | `ui-web-modern/references/design-read.md` | GSAP, skills de imagen, variantes brutalista/soft |
 | [Impeccable](https://impeccable.style) | 2026-10-09 | 60 días | `ui-audit/references/ai-slop.md` | CLI, hooks, detector, `DESIGN.md` paralelo a project-memory |
+| [heydamir/unslop](https://github.com/heydamir/unslop) (CC BY 4.0) | 2026-12-10 | 60 días | `ui-audit/references/ai-slop.md`, `polish-passes.md`; `docs/evaluation-unslop.md` | Plugin, story video, Playwright/ffmpeg, generación de héroes (fal/Replicate) |
+| [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) (Apache-2.0) | 2026-12-10 | 90 días | `harness-template/references/work-spec.md` § Goldfish, `drift-report.md`, `templates/cursor/agents/verifier.md`; `docs/evaluation-egm.md` | Plugin multi-host, 5 etapas/personas, pipeline brainstorm/draft completo |
 | [gpt-6-astra-10k-websites](https://github.com/Barty-Bart/gpt-6-astra-10k-websites) (sin licencia clara) | 2026-10-17 | 60 días | `ui-web-modern/references/scroll-story.md` | Prompts enteros, Higgsfield MCP, secuencias de frames como default |
 | [agentskills.io](https://agentskills.io/specification) | 2026-10-09 | 90 días | El formato ya es el de la suite (`name`, `description`, `references/`) | `allowed-tools`; `compatibility` solo si una skill lo exige |
 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) (MIT) | 2026-10-01 | 90 días | `security-checklist/references/audit.md` | Flota de cazadores |

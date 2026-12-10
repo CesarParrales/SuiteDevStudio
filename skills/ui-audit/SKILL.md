@@ -24,6 +24,7 @@ Con criterios → "el contraste de texto sobre fondo es 2.1:1, WCAG requiere 4.5
 **Accesibilidad WCAG → `references/accessibility.md`**
 **Consistencia visual → `references/visual-consistency.md`**
 **Interfaz genérica de modelo → `references/ai-slop.md`**
+**Pasadas de pulido (post-audit) → `references/polish-passes.md`**
 **Reporte de auditoría → `references/audit-report.md`**
 **Catálogo recursos free → `../ui-web-modern/references/learning-sources.md`**
 

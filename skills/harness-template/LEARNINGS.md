@@ -4,6 +4,12 @@ _(ninguno)_
 
 ## Consolidadas
 
+### 2026-12-10 · destilación EGM (goldfish + drift)
+- **Tipo:** mejora
+- **Hallazgo:** verifier/work-spec no forzaban ojos frescos ni drift doc↔código
+- **Acción:** § Goldfish en work-spec.md, drift-report.md, verifier ampliado; evaluation-egm.md; ADR-H021
+
+
 ### 2026-06-24 · HT-RED-05 GREEN verificado (ciego endurecido)
 - **Tipo:** escenario
 - **Hallazgo:** RED A con amenaza PM; GREEN B lee manifests antes de copiar estructura

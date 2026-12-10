@@ -51,7 +51,8 @@ Plantillas que empaquetan **feedforward + feedback** para topologías recurrente
 | Tema | Archivo |
 |------|---------|
 | Enrutamiento por tipo de tarea | [references/task-routing.md](references/task-routing.md) |
-| Spec feature grande / bug crítico | [references/work-spec.md](references/work-spec.md) |
+| Spec feature grande / bug crítico | [references/work-spec.md](references/work-spec.md) (§ Goldfish al cerrar) |
+| Drift diseño↔código (opt-in) | [references/drift-report.md](references/drift-report.md) |
 | Checklist madurez 20 puntos | [references/readiness-checklist.md](references/readiness-checklist.md) |
 | Score automatizado /20 | `scripts/harness-readiness.sh` (`--ci` ≥16) |
 | Gate proyecto cliente | `harness-test-project.sh`; `validate-agents.sh` + `validate-code-map.sh` + `validate-project-memory.sh` |

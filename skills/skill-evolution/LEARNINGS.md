@@ -13,6 +13,11 @@ Registro de lecciones de uso. `skill-evolution` consolida las pendientes en el S
 
 ## Consolidadas
 
+### 2026-12-10 · upstream Unslop + EGM
+- **Tipo:** mejora
+- **Hallazgo:** dos fuentes útiles sin fila de vigilancia ni evaluation
+- **Acción:** → aplicado en upstream-watch + evaluation-unslop/egm + destilaciones ADR-H020/H021
+
 ### 2026-11-03 · Guía Elkis Dev arquitectura
 - **Tipo:** mejora
 - **Hallazgo:** PDF práctico aportaba config-placement y resiliencia de llamadas; el stack fijo no
