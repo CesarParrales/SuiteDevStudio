@@ -57,6 +57,7 @@ Salvo que el repo o el cliente exijan otra cosa documentada.
 | React | Par de versiones que exija Next/Vite del proyecto | package.json |
 | Filament | Última v3/v4 según compat Laravel | filamentphp.com |
 | Pest | Incluido en Laravel actual o última vía Composer | pestphp.com |
+| Multi-tenant SaaS | `stancl/tenancy` solo si el producto aísla clientes | [tenancy.md](tenancy.md), tenancyforlaravel.com |
 
 **Ejemplo real:** SocialToolsDev usa Laravel 13 + PHP 8.3+ — no downgrade a 11 por defaults viejos de skills.
 

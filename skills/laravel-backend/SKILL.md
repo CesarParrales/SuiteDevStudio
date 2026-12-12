@@ -9,6 +9,7 @@ description: >
   providers, facades, helpers, o cuando diga "cómo hago X en Laravel", "cómo
   estructuro un proyecto Laravel", "Laravel está lento", "cómo testeo en Laravel",
   "cómo hago un admin en Laravel", "código generado por IA", "vibe coding",
+  multi-tenant, tenancy, stancl, SaaS con clientes aislados,
   o cualquier variante. También aplica en proyectos PHP sin framework definido
   donde Laravel sea la elección a evaluar.
 ---
@@ -24,6 +25,7 @@ Guía de producción para sistemas Laravel: patrones, performance y arquitectura
 **Performance y Producción → `references/performance.md`**
 **Versiones del stack → `references/stack-versions.md`**
 **Fallos de código generado que no explotan al merge → `references/vibe-fallos.md`**
+**SaaS multi-tenant (stancl/tenancy) → `references/tenancy.md`**
 
 ---
 
@@ -78,6 +80,7 @@ Guía de producción para sistemas Laravel: patrones, performance y arquitectura
 | Escribir o arreglar tests | `references/testing.md` |
 | Panel de administración, CRUD interno, dashboard | `references/filament.md` |
 | Código de agente: N+1 escondido, validación duplicada, escritura sin transacción | `references/vibe-fallos.md` |
+| SaaS con un cliente = una empresa (datos, usuarios, colas aislados) | `references/tenancy.md` |
 
 ---
 

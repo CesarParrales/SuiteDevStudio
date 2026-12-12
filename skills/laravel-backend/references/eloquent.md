@@ -8,7 +8,8 @@ class Order extends Model
     // Global scope — aplica a TODAS las queries del modelo
     protected static function booted(): void
     {
-        // Solo órdenes del usuario actual (si aplica multi-tenant)
+        // Filtro por usuario logueado. NO es multi-tenant de SaaS.
+        // Aislamiento por cliente (empresa): references/tenancy.md (stancl/tenancy).
         static::addGlobalScope('tenant', function (Builder $builder) {
             if (auth()->check() && !auth()->user()->isAdmin()) {
                 $builder->where('user_id', auth()->id());
